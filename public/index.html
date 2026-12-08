@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sázky na kurzy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <h1>🎯 Sázky na kurzy</h1>
+
+  <div id="login" class="card hidden">
+    <h2>Přihlášení</h2>
+    <p class="muted">Napiš své jméno a vymysli si 4místný PIN (číslice). Příště se stejným jménem a PINem se vrátíš ke svým bodům. Začínáš s 1000 body.</p>
+    <div class="row">
+      <input id="name" class="grow" placeholder="Jméno" maxlength="20" autocomplete="off">
+      <input id="pin" class="grow" placeholder="PIN (4 číslice)" inputmode="numeric" maxlength="4" autocomplete="off">
+    </div>
+    <p id="loginErr" class="err"></p>
+    <button id="loginBtn">Přihlásit</button>
+  </div>
+
+  <div id="game" class="hidden">
+    <div class="card top">
+      <div><div class="muted" id="who"></div><div class="bal"><span id="bal">0</span> bodů</div></div>
+      <button class="sec" id="logout">Odhlásit</button>
+    </div>
+    <div id="roundBox"></div>
+    <div class="card"><h2>Pořadí</h2><table id="board"></table></div>
+    <div class="card"><h2>Moje kola</h2><div id="hist" class="muted"></div></div>
+  </div>
+</div>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

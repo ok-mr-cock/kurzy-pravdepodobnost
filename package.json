@@ -1,0 +1,8 @@
+{
+  "name": "sazky-kurzy",
+  "version": "1.0.0",
+  "description": "Třídní hra se sázkami na kurzy (body, ne peníze)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

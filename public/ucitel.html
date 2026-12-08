@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sázky – učitel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <h1>🧑‍🏫 Sázky – učitel</h1>
+
+  <div id="login" class="card">
+    <h2>Heslo učitele</h2>
+    <div class="row"><input id="pw" type="password" class="grow" placeholder="Heslo"><button id="pwBtn">Vstoupit</button></div>
+    <p id="pwErr" class="err"></p>
+  </div>
+
+  <div id="main" class="hidden">
+    <div id="newRound" class="card hidden">
+      <h2>Nové kolo</h2>
+      <p class="muted">Napiš sázkové příležitosti. Žáci k nim nejdřív odhadnou pravděpodobnosti, kurzy se vytvoří až z jejich průměru. Událost bez textu se přeskočí.</p>
+      <div id="form"></div>
+      <p id="createErr" class="err"></p>
+      <button id="createBtn">Vytvořit odhady</button>
+    </div>
+
+    <div id="roundCtl" class="card hidden"></div>
+    <div id="charts" class="card hidden"></div>
+    <div id="stats" class="card hidden"></div>
+
+    <div class="card">
+      <h2>Žáci</h2>
+      <table id="players"></table>
+      <p class="muted" id="noPlayers"></p>
+    </div>
+
+    <div class="card">
+      <h2>Správa hry</h2>
+      <div class="row">
+        <button class="sec" id="resetPts">Vrátit všem 1000 bodů</button>
+        <button class="danger" id="resetAll">Smazat všechny žáky</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="charts.js"></script>
+<script src="ucitel.js"></script>
+</body>
+</html>
